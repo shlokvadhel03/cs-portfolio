@@ -3,142 +3,78 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shlok Vadhel computer science portfolio</title>
-<meta name="claude:search" content="A computer science graduate's portfolio with four C++ programs: a help desk ticket tracker, a network checker, a bus commute checker and an AI clip finder. Each shows real program output with a link to the code. Deep green opening, white sections, terminal panels, and contact details at the end.">
-<meta name="description" content="C++ projects by Shlok Vadhel: help desk tickets, network troubleshooting, bus trip planning and AI-assisted video editing.">
+<title>Shlok Vadhel, software projects</title>
+<meta name="description" content="Four C++ projects: a bus trip planner, a help desk tracker, a network checker and a clip finder for video editors.">
+<meta property="og:title" content="Shlok Vadhel, software projects">
+<meta property="og:description" content="Four C++ projects.">
+<meta property="og:image" content="https://shlokvadhel03.github.io/cs-portfolio/preview.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Inter+Tight:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1412);--ink:light-dark(#10211e,#eef5f2);--soft:light-dark(#4b605b,#a7bab4);--rule:light-dark(#d5e0dc,#2a3b37);--link:light-dark(#00594f,#a9e5c9);--deep:#00463c;--term:#002b25;--lime:#e6f5c8}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#151515,#f1f1ef);--soft:light-dark(#62625e,#a3a39e);--panel:light-dark(#f3f3f0,#1b1b1a);--line:light-dark(#dcdcd6,#343432);--street:light-dark(#c9c9c2,#41413e);--red:light-dark(#d8321f,#ff6a55);--blue:light-dark(#1d5bd1,#7aa7ff)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,Arial,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Inter Tight",Inter,Arial,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
-h1{font-size:clamp(36px,4.6vw,52px)}h2{font-size:clamp(28px,3.2vw,38px)}
-p,ul{margin:0;max-width:62ch}ul{padding-left:20px;display:grid;gap:6px}
-a{color:var(--link);font-weight:600;text-underline-offset:4px}
-:focus-visible{outline:3px solid currentColor;outline-offset:3px}
-header,footer{background:var(--deep);color:#fff}header a,footer a{color:var(--lime)}
-header>div,main,footer>div{max-width:1240px;margin:auto;padding:clamp(40px,6vw,84px) max(5vw,16px)}
-header>div,section{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
-header .words,section .words{display:grid;gap:18px;justify-items:start}
-nav{display:flex;flex-wrap:wrap;gap:12px}
-nav a{min-height:48px;padding:0 20px;display:inline-flex;align-items:center;border:2px solid var(--lime);text-decoration:none}
-nav a:first-child{background:var(--lime);color:var(--deep)}
-main{display:grid;gap:clamp(56px,7vw,96px)}
-pre{margin:0;width:100%;background:var(--term);color:#dff0e9;padding:22px;overflow-x:auto;font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-header pre{border:1px solid #2f7568}
-pre b{color:var(--lime);font-weight:600}
-small{font-size:15px;color:var(--soft)}
-dl{margin:0;grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);border-top:3px solid var(--ink)}
-dt,dd{margin:0;padding:16px 0;border-bottom:1px solid var(--rule)}dt{font-weight:700;padding-right:16px}
-section h2.full{grid-column:1/-1}
-footer>div{display:grid;gap:16px;justify-items:start}footer .mail{font-size:clamp(20px,3vw,28px);overflow-wrap:anywhere}
-@media(max-width:860px){header>div,section{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:560px){pre{font-size:13px;padding:16px}dl{grid-template-columns:minmax(0,1fr)}dt{border:0;padding-bottom:0}dd{padding-top:4px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Geist,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+header,main,footer{max-width:1200px;margin:auto;padding-inline:24px}
+header,footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 28px;padding-block:24px}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}
+:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+header>a{font-weight:600}
+h1{font-size:clamp(34px,5.2vw,64px);line-height:1.04;letter-spacing:-.035em;font-weight:500;margin:clamp(56px,9vw,120px) 0 clamp(40px,6vw,72px);max-width:14em;text-wrap:balance}
+h2{font-size:20px;line-height:1.3;font-weight:600;letter-spacing:-.01em;margin:0}
+p{margin:4px 0 0;color:var(--soft);max-width:58ch}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:56px 24px}
+article{grid-column:span 12;display:flex;flex-direction:column}
+.seven{grid-column:span 7}.five{grid-column:span 5}
+.view{background:var(--panel);border-radius:10px;overflow:hidden;flex:1;display:grid;align-content:center}
+.cap{display:flex;justify-content:space-between;gap:24px;padding-top:16px}
+.cap>a{font-weight:500;white-space:nowrap;flex:none}
+svg{display:block;width:100%;height:auto}svg text{font:500 13px Geist,system-ui,sans-serif;fill:var(--ink)}
+.pad{padding:clamp(20px,3vw,40px)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:500;color:var(--soft)}td,th{padding:13px 12px 13px 0;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border:0}
+.steps{display:grid;font-size:15px}.steps div{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}
+.bad{color:var(--red)}.steps strong{padding-top:18px;font-weight:600}
+.track{position:relative;height:64px;margin-top:8px}.track i{position:absolute;top:0;bottom:0;border-radius:4px;background:var(--street);border-right:2px solid var(--panel)}
+.track b{position:absolute;top:0;bottom:0;border-radius:5px;background:var(--blue);color:light-dark(#fff,#111);font-weight:500;font-size:14px;line-height:1.25;padding:10px 12px;overflow:hidden}
+.track b.no{background:none;border:1.5px dashed var(--red);color:var(--red)}
+.track.thin{height:14px}
+.key{font-size:14px;color:var(--soft);margin-top:20px}
+footer{margin-top:clamp(72px,10vw,140px);color:var(--soft);font-size:15px}
+@media(max-width:800px){.seven,.five{grid-column:span 12}header,main,footer{padding-inline:16px}.cap{display:block}.cap>a{display:inline-block;margin-top:10px}.map{overflow:hidden}.map svg{width:165%;margin-left:-14%}svg text{font-size:16px}.hide{display:none}.track b{font-size:13px;padding:8px}}
 </style>
 </head>
 <body>
-<header><div>
-<div class="words">
-<h1>Shlok Vadhel writes software that solves small, real problems</h1>
-<p>University of Regina computer science diploma. Looking for IT support and junior software work in Saskatchewan.</p>
-<nav aria-label="Main"><a href="#work">See the projects</a><a href="#contact">Contact</a></nav>
-</div>
-<pre tabindex="0" aria-label="Output of the help desk tracker"><b>$ helpdesk list</b>
-ID  PRIORITY  TIER  STATUS  FROM  TITLE
-2   urgent    2     open    Asha  Cannot log in
-3   high      1     open    Lee   Wi-Fi drops
-
-<b>$ helpdesk close 3 "Moved the access point"</b>
-Closed ticket 3.</pre>
-</div></header>
+<header><a href="./">Shlok Vadhel</a><nav aria-label="Main"><a href="https://shlokvadhel03.github.io/video-portfolio/">Video work</a><a href="https://github.com/shlokvadhel03/cs-portfolio">GitHub</a><a href="mailto:shlokvadhel@gmail.com">Email</a></nav></header>
 <main>
-<section id="work">
-<div class="words">
-<h2>Help desk tracker</h2>
-<p>Logs support tickets, records what was tried, moves hard problems up a tier and saves the fix.</p>
-<ul><li>C++ with a SQLite database</li><li>User text can't change the SQL</li><li>Each ticket keeps a full history</li></ul>
-<a href="https://github.com/shlokvadhel03/cs-portfolio/tree/main/projects/helpdesk">Help desk tracker code</a>
+<h1>Four C++ tools for everyday problems</h1>
+<div class="grid">
+<article>
+<div class="view map"><svg viewBox="90 392 820 420" role="img" aria-label="Map of Regina's bus network with a trip from Gordon Road to downtown: bus 40 at 8:20, change at 8:50, bus 9 at 8:52, arrive 8:55">
+<path d="M244 457L246 455L260 449L335 449L336 461L334 486L451 486L451 462L471 462L471 450L505 450L505 358L451 358L451 347L448 347L344 347L344 358L291 358L291 342L284 342L284 339L215 339L202 332L237 271L237 227L225 228L213 240L209 236L204 234L171 234L146 227L115 227L91 222L88 248M88 248L91 269L150 270L150 251L157 230L171 234L205 234L209 236L213 240L225 228L237 227L237 271L202 332L215 339L284 339L284 342L291 342L291 358L344 358L344 347L449 347L451 347L451 358L505 358L505 450L464 450L464 462L451 462L451 486L334 486L336 455L335 449L331 449L331 437L286 437L286 449L260 449L246 455L244 457M463 229L471 229L471 202L505 202L504 172L507 156L507 144L523 143L526 146L548 146L548 121L546 114L542 108L535 103L518 103L501 109L480 109L474 112L467 126L467 132L463 136L463 163L474 171L495 171L499 169L499 166L505 166L504 172L505 202L471 202L471 242L451 242L451 228L557 229L557 242L539 242L539 278L552 278L552 289L505 289L505 450L464 450L464 462L451 462L451 416L77 415L77 434L52 434L52 415L-190 416L-190 499L-171 499L-171 498M-171 498L-171 492L-177 492L-177 499L-190 499L-190 416L77 415L77 434L52 434L52 415L131 415L131 369L151 369L153 384L164 403L164 415L451 416L451 462L471 462L471 450L505 450L505 289L491 289L491 255L451 255L451 228L463 229M863 486L857 487L859 493L860 522L872 522L872 530L876 540L879 589L878 604L863 604L856 606L851 609L841 618L834 610L836 609L834 607L835 606L836 607L834 610L830 606L825 604L819 615L799 642L796 651L795 661L780 660L775 659L762 648L735 628L664 628L665 624L663 622L664 621L664 628L683 628L683 615L710 575L728 588L740 573L664 515L664 576L611 576L611 543L505 543L505 450L464 450L464 462L451 462L451 450L444 451L444 447L390 462L390 416L291 415L291 376L285 374L257 374L257 358L238 358L238 361L197 361L198 342L202 332L193 327L150 327L150 270L195 270L218 291L224 295L237 269L237 227L234 227M234 227L225 228L213 240L209 236L205 234L171 234L157 230L150 251L150 327L193 327L202 332L198 342L197 361L238 361L238 358L257 358L257 374L285 374L291 376L291 415L390 416L390 462L451 446L451 462L471 462L471 450L505 450L505 543L611 543L611 576L664 576L664 515L740 573L728 588L710 575L683 615L683 628L664 628L665 624L663 622L664 621L664 628L735 628L762 648L775 659L780 660L795 661L796 651L799 642L819 615L825 604L831 607L833 604L836 607L834 610L841 618L851 609L856 606L863 604L878 604L879 591L878 562L876 555L876 541L872 528L872 486L863 486M498 489L498 486L491 486L491 520L471 520L471 486L464 486L464 508L458 508L458 486L424 486L424 474L417 474L417 486L451 486L451 462L471 462L471 450L552 450L552 462L557 462L557 566L568 566L568 578L567 581L562 584L557 580L557 581L556 580L557 579L557 568L567 569L568 566L557 566L557 520L505 520L505 508L498 508L498 489M324 106L324 112L421 111L422 96L420 94L422 94L422 96L421 111L324 112L322 88L326 71L308 66L299 65L299 74L294 88L277 83L278 73L274 63L268 59L260 59L253 60L243 65L238 66L238 95L221 95L221 101L216 109L216 119L257 119L292 113L291 101L302 103L324 103L324 106M367 94L367 112L324 112L324 103L302 103L291 101L292 113L257 119L216 119L216 109L221 100L222 91L225 78L224 75L216 62L213 61L201 61L198 62L192 72L193 96L173 97L171 84L172 69L171 64L166 62L147 62L143 63L141 66L141 77L142 81L151 91L152 99L140 99L140 122L147 122L156 125L194 125L213 119L261 118L292 113L291 101L302 103L324 103L324 112L344 112L343 91L367 91L367 94M311 765L311 763L296 763L293 761L305 747L308 741L308 691L325 692L375 705L437 705L437 681L451 681L451 705L493 705L494 700L499 696L527 696L527 704L563 704L564 695L566 681L567 671L585 671L610 673L611 684M611 684L610 700L598 703L583 704L527 704L527 696L499 696L494 700L493 705L451 705L451 681L437 681L437 705L375 705L320 691L260 690L258 709L258 758L255 770L254 805L255 809L257 811L261 812L295 812L299 810L310 792L311 765M324 106L324 112L344 112L344 162L356 162L356 172L359 176L383 176L383 218L440 218L440 242L451 242L451 228L464 229L464 242L451 242L451 462L471 462L471 450L505 450L505 497L519 497L519 520L643 520L650 515L654 508L664 515L664 496L698 497L701 510L694 512L688 516L680 527L740 573L745 566L748 557L732 552L729 549L728 544L728 511L730 505L739 492L771 499L771 522L793 524L813 535L822 547L834 554L845 537L847 529L847 522L872 522L872 486L863 486M863 486L859 486L851 491L847 491L847 531L843 540L834 554L822 547L813 535L793 524L771 522L771 499L739 492L730 505L728 511L728 544L729 549L732 552L748 557L745 566L740 573L680 527L688 516L694 512L701 510L698 497L664 496L664 515L654 508L650 515L643 520L519 520L519 497L505 497L505 450L464 450L464 462L451 462L451 228L464 229L464 242L440 242L440 218L383 218L383 176L394 176L420 171L425 165L424 153L422 151L419 150L360 150L357 151L356 153L356 162L344 162L344 112L367 112L367 91L343 91L343 73L326 71L322 88L324 106M571 702L571 704L557 704L554 713L554 721L555 730L558 738L566 748L608 776L614 768L616 768L619 763L616 762L613 766L614 768L608 776L597 768L595 762L595 756L602 733L628 692L637 673L650 644L657 631L662 628L683 628L683 615L710 575L728 588L745 566L751 549L768 532L771 522L772 450L731 450L731 424M731 424L729 392L782 392L808 385L811 402L811 439L817 439L817 458L771 458L771 522L768 532L751 549L745 566L728 588L710 575L683 615L683 628L657 627L630 687L620 706L602 732L590 743L578 751L571 751L564 747L561 743L556 732L554 723L554 715L562 689L564 671L567 671L567 673L564 695L570 695L571 702M836 607L834 610L846 623L872 633L878 634L878 656L888 656L888 665L908 667L933 666L943 668L941 677L937 683L923 695L906 718L898 711L892 709L856 709L855 683L852 675L847 669L825 653L820 652L816 654L807 662L802 661L779 660L774 658L762 648L735 628L664 628L657 627L635 678L620 706L602 732L590 743L580 750L572 751L565 747L559 739L555 728L554 717L557 704L571 704L571 698L569 695L564 695L563 704L527 704L527 696L498 696L493 702L493 724M493 724L493 757L473 778L473 799L475 801L483 808L518 808L533 793L534 780L555 748L561 743L555 731L554 718L557 704L563 704L564 695L570 695L571 704L557 704L554 719L556 732L561 743L564 747L584 760L625 697L637 673L650 644L659 629L664 628L735 628L762 648L775 659L780 660L795 661L796 651L799 642L819 615L825 604L831 607L833 604L836 607M281 577L284 581L287 581L296 571L291 565L291 549L303 536L293 525L300 518L291 504L284 495L282 486L451 486L451 466M451 466L451 446L491 436L505 438L505 474L451 474L451 486L282 486L284 495L291 504L300 518L293 525L303 536L308 532L316 547L317 563L291 563L282 560L278 560L273 565L273 568L281 577M619 763L616 762L613 766L614 768L608 776L565 747L561 743L556 733L554 719L557 704L571 704L570 695L564 695L566 681L567 671L564 671L562 654L555 639L545 626L525 609L512 582L512 568L506 558L505 552L505 450L464 450L464 462L451 462L451 300L421 301L398 279L384 277L383 266L337 266L302 256L237 256L237 152L214 152L205 147L201 146L201 131L199 124L213 119L227 119M227 119L238 119L237 256L302 256L337 266L383 266L384 277L398 279L421 301L451 300L451 462L471 462L471 450L505 450L505 552L506 558L512 568L512 582L525 609L545 626L555 639L562 654L564 671L567 671L566 681L564 695L570 695L571 704L557 704L554 719L556 733L561 743L565 747L608 776L614 768L616 768L619 763M227 119L257 119L292 113L293 119L291 131L289 146L303 146L303 152L329 152L331 153L331 186L329 191L326 192L291 191L291 256L302 256L337 266L383 266L384 277L390 278L390 392L451 392L451 462L471 462L471 450L505 450L505 552L506 558L512 568L512 582L525 609L545 626L555 639L562 654L564 671L567 671L566 681L564 695L570 695L571 704L557 704L554 714L554 722L555 731L559 739L566 748L608 776L614 768L616 767L619 763L616 762L613 766L614 768L608 776L617 781L626 782L651 776L656 772L659 767L652 763L650 766M650 766L652 763L659 767L656 772L651 776L626 782L617 781L608 776L614 768L616 767L619 763L616 762L613 766L614 768L608 776L566 748L558 738L555 730L554 721L554 713L557 704L571 704L570 695L564 695L566 681L567 671L564 671L562 654L555 639L545 626L525 609L512 582L512 568L506 558L505 552L505 450L464 450L464 462L451 462L451 370L344 370L344 358L332 358L332 334L339 316L342 300L291 300L291 256L237 256L238 174L224 175L204 177L160 177L138 173L126 172L131 150L151 150L158 146L196 146L196 138L201 137L201 130L199 124L213 119L227 119M324 104L324 103L302 103L291 101L292 113L259 118L238 119L238 23L287 23L295 26L307 38L312 40L343 41L343 73L326 71L322 88L324 112L390 112L390 154L389 158L383 166L383 196L426 189L437 191L448 202L471 202L471 229L458 229L458 242L451 242L451 681L437 681L437 693L437 705L451 705L451 764L448 766L446 785L439 785L397 778L311 778L311 765M311 765L311 763L296 763L293 761L306 745L308 741L308 735L280 731L258 733L258 758L255 768L255 780L291 778L291 767L293 761L296 763L311 763L311 778L397 778L439 785L451 785L451 705L437 705L437 693L437 681L451 681L451 242L458 242L458 229L471 229L471 202L450 202L450 186L406 192L384 191L383 166L389 158L390 154L390 112L324 112L324 104M437 688L437 681L451 681L451 705L493 705L494 700L499 696L527 696L527 704L571 704L570 695L564 695L566 681L567 671L564 671L562 654L556 640L541 646L527 647L527 659L519 659L507 665L496 665L496 647L492 647L492 643L475 643L475 647L451 647L451 462L471 462L471 450L505 450L505 416L451 416L451 392L390 392L390 278L384 277L383 266L337 266L302 256L291 256L291 191L326 192L328 191L331 186L331 153L329 152L289 152L291 131L293 119L292 113L257 119L226 119M226 119L213 119L199 124L201 131L201 146L158 146L151 150L131 150L126 172L138 173L160 177L204 177L224 175L238 174L237 256L291 256L291 300L342 300L339 316L332 334L332 358L344 358L344 370L451 370L451 416L505 416L505 450L464 450L464 462L451 462L451 647L475 647L475 643L492 643L492 647L496 647L496 665L507 665L519 659L527 659L527 647L541 646L556 640L562 654L564 671L567 671L566 681L564 695L570 695L571 704L527 704L527 696L499 696L494 700L493 705L437 705L437 688M959 505L948 505L947 470L872 470L872 486L859 486L851 491L847 491L847 500L837 500L834 499L823 485L819 482L800 482L794 485L786 498L779 500L739 492L745 483L745 474L471 474L471 450L477 450M477 450L505 450L505 474L745 474L745 483L739 492L779 500L783 499L786 497L794 486L797 483L815 481L822 484L831 497L836 500L872 500L872 486L859 486L851 491L847 491L847 471L877 470L947 470L948 490L968 490L972 493L977 502L971 505L959 505M472 450L464 450L464 462L451 462L451 300L422 301L407 288L410 284L410 239L429 239L439 242L451 242L451 228L471 229L471 202L505 202L504 172L507 156L507 144L523 143L526 146L548 146L548 133M548 133L548 121L546 115L541 107L536 103L518 103L501 109L480 109L474 113L467 126L467 132L463 136L463 163L474 171L495 171L499 169L499 166L505 166L504 172L505 202L471 202L471 229L458 229L458 242L439 242L429 239L383 239L383 218L410 218L410 284L407 288L422 301L451 300L451 416L505 416L505 450L472 450M888 644L888 628L911 628L911 603L943 604L943 628L984 628L984 663L968 663L953 669L943 668L941 677L937 683L923 695L916 705L874 674L878 667L878 634L872 633L847 623L843 620L834 610L836 609L834 606L835 606L836 607L834 610L830 606L825 604L827 597L826 579L815 578L786 564L776 562L762 562L748 557L745 566L740 573L607 471L598 469L573 450L481 450M481 450L471 450L471 441L491 436L505 438L505 450L573 450L598 469L607 471L740 573L746 562L756 566L759 561L762 562L776 562L791 566L816 578L826 579L827 597L825 604L831 607L833 604L836 607L834 610L843 620L847 623L872 633L878 634L878 656L881 656L881 646L888 646L888 644M33 226L56 226L83 221L86 221L115 227L146 227L171 234L204 234L209 236L213 240L224 229L227 227L291 227L291 256L302 256L309 258L311 252L316 243L323 236L336 230L383 229L383 239L429 239L439 242L451 242L451 228L464 229L464 242L557 242L557 226L559 223L561 222L579 234L596 249L631 273L638 263L650 274L652 270M652 270L669 246L671 237L665 235L659 232L666 223L629 214L618 202L564 202L557 226L557 242L471 242L471 229L458 229L458 242L451 242L439 242L429 239L383 239L383 229L340 229L332 231L323 236L316 243L311 252L309 258L302 256L291 256L291 227L227 227L224 229L213 240L209 236L204 234L171 234L146 227L115 227L86 221L83 221L56 226L40 226L40 220L29 220L28 226L33 226M420 804L416 804L416 781L397 778L311 778L311 763L296 763L293 761L291 767L291 778L363 778L363 754L397 754L397 705L437 705L437 681L430 681L416 648L397 624L397 559L390 549L390 486L451 486L451 462L471 462L471 450L557 450L557 418L563 415L731 415L731 427L718 428L718 450L772 450L771 499L780 500L785 498L794 486L798 482L815 481L822 484L831 497L836 500L872 500L872 486L863 486M863 486L859 486L851 491L847 491L847 471L847 451L848 444L851 438L863 419L871 425L868 431L869 441L866 448L841 442L838 444L823 467L820 469L811 469L811 459L817 458L817 439L811 439L811 402L808 385L814 384L827 384L828 400L830 403L833 405L844 407L856 401L859 397L862 389L858 378L856 346L840 346L827 350L823 353L821 358L811 353L784 361L784 369L791 397L791 415L755 415L755 369L729 376L729 405L731 415L664 415L664 474L505 474L505 450L478 450L478 460L477 462L451 462L451 681L437 681L437 705L493 705L492 760L535 760L544 765L534 780L533 792L518 808L482 808L473 799L473 785L439 785L416 781L416 808L432 808L432 805L420 804M652 270L664 253L673 259L714 269L713 249L718 247L730 247L736 249L736 288L764 266L771 266L771 337L769 342L764 344L712 344L707 343L698 339L698 325L694 325L692 324L683 305L676 296L666 286L652 276L638 263L624 283L640 291L655 302L663 311L664 358L557 358L557 450L464 450L464 474L491 474L491 520L458 520L458 508L444 508L444 520L390 520L390 547L377 547L358 536L351 536L351 542L345 542L345 563L370 563L370 589L371 593L359 599L364 606L370 611L377 623L370 626L345 626L345 682L437 681L437 778L417 775L416 781L436 785L437 778L417 775L416 781L416 808L432 808L432 808L431 804L429 805L427 804L420 804M420 804L416 804L416 781L436 785L437 681L345 682L345 626L370 626L377 623L370 611L364 606L359 599L371 593L370 589L370 563L345 563L345 542L351 542L351 536L358 536L377 547L390 547L390 520L444 520L444 508L451 508L451 520L471 520L471 450L557 450L557 381L611 381L612 304L613 300L617 293L638 263L650 274L652 270M420 804L416 804L416 781L439 785L473 785L473 799L482 808L518 808L533 792L534 780L544 765L535 760L492 760L493 705L437 705L437 681L451 681L451 462L471 462L471 450L505 450L505 474L664 474L664 415L731 415L729 405L729 376L755 369L755 415L791 415L791 397L784 369L784 361L811 353L821 358L823 353L827 350L840 346L856 346L858 378L862 389L859 397L856 401L844 407L833 405L830 403L828 400L827 384L814 384L808 385L811 400L811 415L858 416L871 425L868 431L869 441L866 448L868 449L870 451L870 461L872 467L872 486L863 486M863 486L859 486L851 491L847 491L847 500L838 500L832 498L823 485L820 482L815 481L801 482L794 485L787 496L784 499L780 500L771 499L772 450L718 450L718 428L731 427L731 415L563 415L557 418L557 450L478 450L478 460L477 462L451 462L451 486L390 486L390 549L397 559L397 624L416 648L430 681L437 681L437 705L397 705L397 754L363 754L363 778L311 778L311 763L296 763L293 761L291 767L291 778L345 778L345 803L363 803L363 778L401 779L416 781L416 808L432 808L432 805L420 804" fill="none" stroke="var(--street)" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M257 780L272 780L291 778L291 767L293 761L296 763L311 763L311 778L397 778L439 785L451 785L451 705L437 705L437 693L437 681L451 681L451 466" fill="none" stroke="var(--red)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M451 466L451 462L471 462L471 450L484 450" fill="none" stroke="var(--blue)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="var(--bg)" stroke="var(--ink)" stroke-width="2.5"><circle cx="257" cy="780" r="6"/><circle cx="451" cy="466" r="6"/><circle cx="484" cy="450" r="6"/></g>
+<g stroke="var(--panel)" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><text x="243" y="804">8:20 Gordon Rd, bus 40</text><text x="437" y="471" text-anchor="end">8:50 change to bus 9</text><text x="498" y="451">8:55 11th Ave</text></g>
+</svg></div>
+<div class="cap"><div><h2>Bus commute checker</h2><p>Can you get to a job by bus, and when do you have to leave? Searches Regina's full schedule for trips with one bus or two.</p></div><a href="https://github.com/shlokvadhel03/cs-portfolio/tree/main/projects/buscheck">View code</a></div>
+</article>
+<article class="seven">
+<div class="view pad"><table><thead><tr><th>ID</th><th>Priority</th><th>Tier</th><th class="hide">From</th><th>Title</th></tr></thead><tbody><tr><td>2</td><td class="bad">Urgent</td><td>2</td><td class="hide">Asha</td><td>Cannot log in after password change</td></tr><tr><td>3</td><td>High</td><td>1</td><td class="hide">Lee</td><td>Wi-Fi drops in meeting room</td></tr><tr><td>4</td><td>Normal</td><td>1</td><td class="hide">Sam</td><td>Second monitor not detected</td></tr></tbody></table></div>
+<div class="cap"><div><h2>Help desk tracker</h2><p>Logs support tickets and keeps a history of every fix.</p></div><a href="https://github.com/shlokvadhel03/cs-portfolio/tree/main/projects/helpdesk">View code</a></div>
+</article>
+<article class="five">
+<div class="view pad"><div class="steps"><div><span>Internet</span><span>OK</span></div><div><span>DNS lookup</span><span class="bad">Failed</span></div><div><span>Website</span><span class="bad">Skipped</span></div><div><span>Disk space</span><span>OK</span></div><strong>Check the DNS settings.</strong></div></div>
+<div class="cap"><div><h2>Network checker</h2><p>Finds out why a computer is offline.</p></div><a href="https://github.com/shlokvadhel03/cs-portfolio/tree/main/projects/netcheck">View code</a></div>
+</article>
+<article>
+<div class="view pad"><div class="track thin" aria-hidden="true"><i style="left:0.0%;width:6.9%"></i><i style="left:6.9%;width:7.6%"></i><i style="left:14.4%;width:9.3%"></i><i style="left:23.8%;width:8.3%"></i><i style="left:32.1%;width:9.6%"></i><i style="left:41.7%;width:8.3%"></i><i style="left:50.0%;width:10.3%"></i><i style="left:60.3%;width:8.6%"></i></div><div class="track"><b style="left:6.9%;width:34.8%">From fixing ovens to baking</b><b style="left:50%;width:18.9%">Be bad at it</b><b class="no" style="left:68.9%;width:25.5%">Rejected: past the end</b></div><div class="key">Grey is the interview. Blue clips are real moments. The AI made up the third one.</div></div>
+<div class="cap"><div><h2>Clip finder</h2><p>AI can suggest short clips from a long interview, but it sometimes invents timestamps. This checks each one, then writes an edit list for video software.</p></div><a href="https://github.com/shlokvadhel03/cs-portfolio/tree/main/projects/clipfinder">View code</a></div>
+</article>
 </div>
-<pre tabindex="0" aria-label="A ticket and its history"><b>$ helpdesk show 2</b>
-Ticket 2: Cannot log in
-From Asha, account, urgent priority, tier 2, open
-
-2026-12-22 11:14:21 UTC  opened: Cannot log in
-2026-12-22 11:14:21 UTC  escalated to tier 2:
-                         Account is locked on the server</pre>
-</section>
-<section>
-<div class="words">
-<h2>Network checker</h2>
-<p>Runs the first checks a technician would and says what is most likely wrong.</p>
-<ul><li>Tests the internet, DNS, a website and disk space</li><li>Uses sockets directly, with a 3 second connection limit</li></ul>
-<a href="https://github.com/shlokvadhel03/cs-portfolio/tree/main/projects/netcheck">Network checker code</a>
-</div>
-<pre tabindex="0" aria-label="Network checker finding a DNS problem"><b>$ netcheck</b>
-[ OK ] Internet (1.1.1.1)      connected
-[FAIL] DNS lookup              Name or service not known
-[FAIL] Website www.uregina.ca  skipped, the name did
-                               not resolve
-[ OK ] Disk space              64 GB free (23%)
-
-The internet works, but names do not resolve.
-Check the DNS settings.</pre>
-</section>
-<section>
-<div class="words">
-<h2>Bus commute checker</h2>
-<p>Tells you if a job in Regina is reachable by bus, and the latest time you can leave home.</p>
-<ul><li>Reads the city's published schedule</li><li>Plans trips with one or two buses</li><li>Matched a separate brute-force search on 18 random trips</li></ul>
-<a href="https://github.com/shlokvadhel03/cs-portfolio/tree/main/projects/buscheck">Bus commute checker code</a>
-</div>
-<pre tabindex="0" aria-label="A bus trip from Harbour Landing to downtown"><b>$ buscheck data --from 50.4040,-104.6610
-    --to 50.4501,-104.6100
-    --date 20260818 --arrive 09:00</b>
-Yes. Leave home by 08:17 and arrive at 08:56, 3 min early.
-
-  08:20  Bus 40 (ALBERT NORTH EXPRESS)
-         from Gordon Rd @ James Hill Rd (EB)
-  08:50  Get off at Albert St @ Victoria Ave (NB)
-  08:52  Bus 9 (PARKRIDGE)
-         from Albert St @ Victoria Ave (NB)
-  08:55  Get off at 11th Ave @ Scarth St (EB)</pre>
-</section>
-<section>
-<div class="words">
-<h2>AI clip finder</h2>
-<p>AI can find good moments in a long interview, but it can invent timestamps too. This checks each suggestion against the real transcript before it becomes an edit list.</p>
-<ul><li>Writes the prompt for any AI chat</li><li>Rejects made-up times, overlaps and bad lengths</li><li>Writes the accepted cuts as a standard edit list</li></ul>
-<a href="https://github.com/shlokvadhel03/cs-portfolio/tree/main/projects/clipfinder">AI clip finder code</a>
-</div>
-<pre tabindex="0" aria-label="The clip finder rejecting an invented time"><b>$ clipfinder check interview.srt reply.txt
-    --video bakery.mp4 --fps 29.97 --out clips.edl</b>
-Accepted: 2
-  00:00:06,200 to 00:00:37,500  From fixing ovens to baking
-  00:00:45,000 to 00:01:02,000  Be bad at it long enough
-Rejected: 1
-  CLIP | 00:01:02,000 | 00:01:25,000 | The secret recipe
-    Does not start and end on a caption in the transcript.
-Saved clips.edl</pre>
-</section>
-<section>
-<h2 class="full">Background</h2>
-<dl>
-<dt>Education</dt><dd>Diploma in Computer Science, University of Regina. Program completed 2026, convocation 2027.</dd>
-<dt>Courses</dt><dd>Object-oriented design, data structures, web and database programming, operating systems, digital systems.</dd>
-<dt>AI tools</dt><dd>I use AI in both programming and video editing. These four projects were built with AI assistance and come with automated tests.</dd>
-<dt>Hardware</dt><dd>Repaired phones as part of a mobile repair course in India.</dd>
-<dt>Leadership</dt><dd>Head Video Editor at Stellar Productions, May 2024 to November 2026. Managed three editors and wrote the team's handbook. <a href="https://shlokvadhel03.github.io/video-portfolio/">See the video portfolio</a>.</dd>
-</dl>
-</section>
 </main>
-<footer id="contact"><div>
-<h2>Get in touch</h2>
-<a class="mail" href="mailto:shlokvadhel@gmail.com">shlokvadhel@gmail.com</a>
-<p>Regina, Saskatchewan. All the code is <a href="https://github.com/shlokvadhel03/cs-portfolio">on GitHub</a>.</p>
-</div></footer>
+<footer><span>shlokvadhel@gmail.com</span><span>Route data: City of Regina</span></footer>
 </body>
 </html>
