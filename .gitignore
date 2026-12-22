@@ -1,0 +1,9 @@
+projects/helpdesk/helpdesk
+projects/netcheck/netcheck
+projects/buscheck/buscheck
+projects/clipfinder/clipfinder
+run-tests
+*.db
+*.edl
+projects/buscheck/data/
+.DS_Store

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shlok Vadhel computer science portfolio</title>
+<meta name="claude:search" content="A computer science graduate's portfolio with four C++ programs: a help desk ticket tracker, a network checker, a bus commute checker and an AI clip finder. Each shows real program output with a link to the code. Deep green opening, white sections, terminal panels, and contact details at the end.">
+<meta name="description" content="C++ projects by Shlok Vadhel: help desk tickets, network troubleshooting, bus trip planning and AI-assisted video editing.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Inter+Tight:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1412);--ink:light-dark(#10211e,#eef5f2);--soft:light-dark(#4b605b,#a7bab4);--rule:light-dark(#d5e0dc,#2a3b37);--link:light-dark(#00594f,#a9e5c9);--deep:#00463c;--term:#002b25;--lime:#e6f5c8}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,Arial,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,4.6vw,52px)}h2{font-size:clamp(28px,3.2vw,38px)}
+p,ul{margin:0;max-width:62ch}ul{padding-left:20px;display:grid;gap:6px}
+a{color:var(--link);font-weight:600;text-underline-offset:4px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+header,footer{background:var(--deep);color:#fff}header a,footer a{color:var(--lime)}
+header>div,main,footer>div{max-width:1240px;margin:auto;padding:clamp(40px,6vw,84px) max(5vw,16px)}
+header>div,section{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+header .words,section .words{display:grid;gap:18px;justify-items:start}
+nav{display:flex;flex-wrap:wrap;gap:12px}
+nav a{min-height:48px;padding:0 20px;display:inline-flex;align-items:center;border:2px solid var(--lime);text-decoration:none}
+nav a:first-child{background:var(--lime);color:var(--deep)}
+main{display:grid;gap:clamp(56px,7vw,96px)}
+pre{margin:0;width:100%;background:var(--term);color:#dff0e9;padding:22px;overflow-x:auto;font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+header pre{border:1px solid #2f7568}
+pre b{color:var(--lime);font-weight:600}
+small{font-size:15px;color:var(--soft)}
+dl{margin:0;grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);border-top:3px solid var(--ink)}
+dt,dd{margin:0;padding:16px 0;border-bottom:1px solid var(--rule)}dt{font-weight:700;padding-right:16px}
+section h2.full{grid-column:1/-1}
+footer>div{display:grid;gap:16px;justify-items:start}footer .mail{font-size:clamp(20px,3vw,28px);overflow-wrap:anywhere}
+@media(max-width:860px){header>div,section{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){pre{font-size:13px;padding:16px}dl{grid-template-columns:minmax(0,1fr)}dt{border:0;padding-bottom:0}dd{padding-top:4px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div>
+<div class="words">
+<h1>Shlok Vadhel writes software that solves small, real problems</h1>
+<p>University of Regina computer science diploma. Looking for IT support and junior software work in Saskatchewan.</p>
+<nav aria-label="Main"><a href="#work">See the projects</a><a href="#contact">Contact</a></nav>
+</div>
+<pre tabindex="0" aria-label="Output of the help desk tracker"><b>$ helpdesk list</b>
+ID  PRIORITY  TIER  STATUS  FROM  TITLE
+2   urgent    2     open    Asha  Cannot log in
+3   high      1     open    Lee   Wi-Fi drops
+
+<b>$ helpdesk close 3 "Moved the access point"</b>
+Closed ticket 3.</pre>
+</div></header>
+<main>
+<section id="work">
+<div class="words">
+<h2>Help desk tracker</h2>
+<p>Logs support tickets, records what was tried, moves hard problems up a tier and saves the fix.</p>
+<ul><li>C++ with a SQLite database</li><li>User text can't change the SQL</li><li>Each ticket keeps a full history</li></ul>
+<a href="https://github.com/shlokvadhel03/cs-portfolio/tree/main/projects/helpdesk">Help desk tracker code</a>
+</div>
+<pre tabindex="0" aria-label="A ticket and its history"><b>$ helpdesk show 2</b>
+Ticket 2: Cannot log in
+From Asha, account, urgent priority, tier 2, open
+
+2026-12-22 11:14:21 UTC  opened: Cannot log in
+2026-12-22 11:14:21 UTC  escalated to tier 2:
+                         Account is locked on the server</pre>
+</section>
+<section>
+<div class="words">
+<h2>Network checker</h2>
+<p>Runs the first checks a technician would and says what is most likely wrong.</p>
+<ul><li>Tests the internet, DNS, a website and disk space</li><li>Uses sockets directly, with a 3 second connection limit</li></ul>
+<a href="https://github.com/shlokvadhel03/cs-portfolio/tree/main/projects/netcheck">Network checker code</a>
+</div>
+<pre tabindex="0" aria-label="Network checker finding a DNS problem"><b>$ netcheck</b>
+[ OK ] Internet (1.1.1.1)      connected
+[FAIL] DNS lookup              Name or service not known
+[FAIL] Website www.uregina.ca  skipped, the name did
+                               not resolve
+[ OK ] Disk space              64 GB free (23%)
+
+The internet works, but names do not resolve.
+Check the DNS settings.</pre>
+</section>
+<section>
+<div class="words">
+<h2>Bus commute checker</h2>
+<p>Tells you if a job in Regina is reachable by bus, and the latest time you can leave home.</p>
+<ul><li>Reads the city's published schedule</li><li>Plans trips with one or two buses</li><li>Matched a separate brute-force search on 18 random trips</li></ul>
+<a href="https://github.com/shlokvadhel03/cs-portfolio/tree/main/projects/buscheck">Bus commute checker code</a>
+</div>
+<pre tabindex="0" aria-label="A bus trip from Harbour Landing to downtown"><b>$ buscheck data --from 50.4040,-104.6610
+    --to 50.4501,-104.6100
+    --date 20260818 --arrive 09:00</b>
+Yes. Leave home by 08:17 and arrive at 08:56, 3 min early.
+
+  08:20  Bus 40 (ALBERT NORTH EXPRESS)
+         from Gordon Rd @ James Hill Rd (EB)
+  08:50  Get off at Albert St @ Victoria Ave (NB)
+  08:52  Bus 9 (PARKRIDGE)
+         from Albert St @ Victoria Ave (NB)
+  08:55  Get off at 11th Ave @ Scarth St (EB)</pre>
+</section>
+<section>
+<div class="words">
+<h2>AI clip finder</h2>
+<p>AI can find good moments in a long interview, but it can invent timestamps too. This checks each suggestion against the real transcript before it becomes an edit list.</p>
+<ul><li>Writes the prompt for any AI chat</li><li>Rejects made-up times, overlaps and bad lengths</li><li>Writes the accepted cuts as a standard edit list</li></ul>
+<a href="https://github.com/shlokvadhel03/cs-portfolio/tree/main/projects/clipfinder">AI clip finder code</a>
+</div>
+<pre tabindex="0" aria-label="The clip finder rejecting an invented time"><b>$ clipfinder check interview.srt reply.txt
+    --video bakery.mp4 --fps 29.97 --out clips.edl</b>
+Accepted: 2
+  00:00:06,200 to 00:00:37,500  From fixing ovens to baking
+  00:00:45,000 to 00:01:02,000  Be bad at it long enough
+Rejected: 1
+  CLIP | 00:01:02,000 | 00:01:25,000 | The secret recipe
+    Does not start and end on a caption in the transcript.
+Saved clips.edl</pre>
+</section>
+<section>
+<h2 class="full">Background</h2>
+<dl>
+<dt>Education</dt><dd>Diploma in Computer Science, University of Regina. Program completed 2026, convocation 2027.</dd>
+<dt>Courses</dt><dd>Object-oriented design, data structures, web and database programming, operating systems, digital systems.</dd>
+<dt>AI tools</dt><dd>I use AI in both programming and video editing. These four projects were built with AI assistance and come with automated tests.</dd>
+<dt>Hardware</dt><dd>Repaired phones as part of a mobile repair course in India.</dd>
+<dt>Leadership</dt><dd>Head Video Editor at Stellar Productions, May 2024 to November 2026. Managed three editors and wrote the team's handbook. <a href="https://shlokvadhel03.github.io/">See the video portfolio</a>.</dd>
+</dl>
+</section>
+</main>
+<footer id="contact"><div>
+<h2>Get in touch</h2>
+<a class="mail" href="mailto:shlokvadhel@gmail.com">shlokvadhel@gmail.com</a>
+<p>Regina, Saskatchewan. All the code is <a href="https://github.com/shlokvadhel03/cs-portfolio">on GitHub</a>.</p>
+</div></footer>
+</body>
+</html>
